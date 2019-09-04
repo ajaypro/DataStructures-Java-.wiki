@@ -7,26 +7,31 @@
 * Uses Hashing function to find the index position in the array
 * Uses modulo function along with hashing technique we generate index position of array
 * Collisions are possible even in good hashing function 
-* We use linear probing also known as open addressing method to find the empty slot(index position) in the array to insert the item, this avoids collision incase we end up 
-  trying to insert into a index position which already has an item  
-* But this linear probing is also not very efficient because the items are clustered and the item that we  trying to fetch will only get index position 
- from hashing function from which we have iterate to find the right index position which results in O(n)
-* To solve this we can use quadratic probing which advances like x+1^2, x+2^2, x+3^2, x+4^2 jumping from 2 cells, 4 cells and 9 cells ....but still
- clusters exist 
-* Double hashing is best apporach, which involves 2 functions, 
-   func1 - takes item as argument & gives the index position of the item
-   func2 - takes item as argument & gives step size of the item which gives the steps in cluster to find the index position
-* For double hashing we need to have arraysize as a prime number
-   step1 func1 takes item and gives index of array.
-   step2 func2 takes item and gives steps required to find empty slot (index position)
-           does a modulo with arraysize to give empty slot position, if its empty we fill in else we repeat the process
+Hashtable 
+
+use hashing function that gives the index position of the array which it uses to store 
+
+### Resolving collisions
+
+* We use linear probing to find empty slots such as moving one slot to another to find empty slot 
+
+* However linear probing is not efficient as this gives o(n) where n no. of hops to find empty slot
+
+* We use quadratic probing such as that the if index position is `x`, if its full then we jump to `x+1^2`, `x+2^2`, `x+3^2`
+* But still this approach has more clustering such as for the above equation if `x=1` then it would be 1, 4, 9 ,16. 
+
+* Better approach is double hashing which has two hashing functions 
+where `func1` will return index position and if it
+has occupied it will go to `func2` which gives the step size to find the array index open position.
+
+* We do modulus of index which we got from `func2` with arraysize because sometimes the `index` that we have got might go beyond arraysize which would be `arrayOutOfBoundException`. 
+
+* Important is arraysize should be prime number which does not go into endless infinite loop of modulo.
+
 ### Applications
 
 * particularly for associative arrays, database indexing, caches, and sets.	
 
-Image Explanation
-[Hashtable working rough image 2](https://commons.wikimedia.org/wiki/File:Hashtable_DS1.png)
-[Hashtable working rough image](https://commons.wikimedia.org/wiki/File:Hashtable_DS.png)
 
 
 
