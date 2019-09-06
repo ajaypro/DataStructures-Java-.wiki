@@ -28,6 +28,7 @@ has occupied it will go to `func2` which gives the step size to find the array i
 ### Applications
 
 * particularly for associative arrays, database indexing, caches, and sets.	
+* [Consistent Hashing](https://www.youtube.com/watch?v=zaRkONvyGr8)
 * [Load balancing - why consistent hashing required](https://www.youtube.com/watch?v=K0Ta65OqQkY)
 
 
