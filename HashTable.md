@@ -14,12 +14,9 @@ use hashing function that gives the index position of the array which it uses to
 ### Resolving collisions
 
 * We use linear probing to find empty slots such as moving one slot to another to find empty slot 
-
 * However linear probing is not efficient as this gives o(n) where n no. of hops to find empty slot
-
 * We use quadratic probing such as that the if index position is `x`, if its full then we jump to `x+1^2`, `x+2^2`, `x+3^2`
 * But still this approach has more clustering such as for the above equation if `x=1` then it would be 1, 4, 9 ,16. 
-
 * Better approach is double hashing which has two hashing functions 
 where `func1` will return index position and if it
 has occupied it will go to `func2` which gives the step size to find the array index open position.
@@ -31,6 +28,7 @@ has occupied it will go to `func2` which gives the step size to find the array i
 ### Applications
 
 * particularly for associative arrays, database indexing, caches, and sets.	
+* [Load balancing - why consistent hashing required](https://www.youtube.com/watch?v=K0Ta65OqQkY)
 
 
 
