@@ -29,6 +29,7 @@ has occupied it will go to `func2` which gives the step size to find the array i
 
 * [Hashmap working](https://howtodoinjava.com/java/collections/hashmap/how-hashmap-works-in-java/)
 * [Usage of hashcode() and equals()](https://stackoverflow.com/questions/1894377/understanding-the-workings-of-equals-and-hashcode-in-a-hashmap)
+
    ```
    HashMap<Integer, Integer> map = new HashMap<>();
         map.put(1, 23);
@@ -37,9 +38,11 @@ has occupied it will go to `func2` which gives the step size to find the array i
         map.put(null,45);
         map.put(4, 67);
         map.put(5, 67);
- map.forEach((K,V) -> System.out.println("Item : " + K + " Count : " + V));
+     map.forEach((K,V) -> System.out.println("Item : " + K + " Count : " + V));
+
   ```
    Output
+
    ```
     Item : null Count : 45 - value been replaced for null key
     Item : 1 Count : 22 - value been replaced for same key
