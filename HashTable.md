@@ -53,6 +53,9 @@ has occupied it will go to `func2` which gives the step size to find the array i
    
 * In java8 collision is improved by using balanced trees that will convert itself from linkedlist, once the number of items in a hash bucket grows beyond a certain threshold, that bucket will switch from using a linked list of entries to a balanced tree. In the case of high hash collisions, this will improve worst-case performance from O(n) to O(log n).
 
+* [Using custom key or using mutable object as key](https://howtodoinjava.com/java/collections/hashmap/design-good-key-for-hashmap/) 
+  
+
 ### Applications
 
 * particularly for associative arrays, database indexing, caches, and sets.	
