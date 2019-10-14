@@ -25,6 +25,29 @@ has occupied it will go to `func2` which gives the step size to find the array i
 
 * Important is arraysize should be prime number which does not go into endless infinite loop of modulo.
 
+### Hashmap
+
+* [Hashmap working](https://howtodoinjava.com/java/collections/hashmap/how-hashmap-works-in-java/)
+   ```
+   HashMap<Integer, Integer> map = new HashMap<>();
+        map.put(1, 23);
+        map.put(1, 22);
+        map.put(null,34);
+        map.put(null,45);
+        map.put(4, 67);
+        map.put(5, 67);
+ map.forEach((K,V) -> System.out.println("Item : " + K + " Count : " + V));
+  ```
+   Output
+   ```
+    Item : null Count : 45 - value been replaced for null key
+    Item : 1 Count : 22 - value been replaced for same key
+    Item : 4 Count : 67
+    Item : 5 Count : 67 - for different key they can be same value. 
+   ```
+   
+* In java8 collision is improved by using balanced trees that will convert itself from linkedlist, once the number of items in a hash bucket grows beyond a certain threshold, that bucket will switch from using a linked list of entries to a balanced tree. In the case of high hash collisions, this will improve worst-case performance from O(n) to O(log n).
+
 ### Applications
 
 * particularly for associative arrays, database indexing, caches, and sets.	
